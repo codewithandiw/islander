@@ -41,7 +41,7 @@ The script fetches and builds [mediaremote-adapter](https://github.com/ungive/me
 
 ### Windows Version (Rust)
 
-A full recreation of Islander for Windows is available in the [`islander-win`](./islander-win) folder.
+A full recreation of Islander for Windows is available in the [`islander-win`](./islander-win) folder...
 
 #### Requirements:
 - Windows 10 (1903+) or Windows 11
